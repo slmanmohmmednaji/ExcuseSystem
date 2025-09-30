@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login/Register</title>
+    <link rel="stylesheet" href="Bootstrap&icons/css/bootstrap.min.css">
+    <link rel="stylesheet" href="Bootstrap&icons/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand bg-warning">
+        <div class="container-fluid mx-2 fw-bold">
+            <a class="navbar-brand text-black logo" href="#">Excuses System</a>
+            <div class="login/Register">
+                <a class="fw-bold text-light btn btn-dark" href="index.php">Back To HOME PAGE</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- login Section -->
+    <section id="LoginSection" class="login text-light container-fluid py-5">
+        <div class="container-fluid">
+            <div class="bg-warning py-3 px-5">
+                <h1 class="text-center fw-bold">Login</h1>
+                <div class="row text-center">
+                    <div id="BtnLoginFacultyMembers" class="col-5 btn">
+                        <span class="fw-bold">faculty members</span>
+                    </div>
+                    <div class="col">
+                        <span class="fw-bold">|</span>
+                    </div>
+                    <div id="BtnLoginStudents" class="col-5 btn btn-dark">
+                        <span class="fw-bold">students</span>
+                    </div>
+                </div>
+            </div>
+            <div class="container mt-5">
+                <!-- Students -->
+                <div id="DivLoginStudents" class="container-fluid row">
+                    <div class="col">
+                        <form action="db/loginStudent.php" method="POST">
+                            <table>
+                                <tr>
+                                    <th>
+                                        <label for="FormControlInputID" class="form-label">Email</label>
+                                    </th>
+                                    <th>
+                                        <input type="email" class="form-control m-2" id="FormControlInputID" name="email" placeholder="Enter your Email" required>
+                                    </th>
+                                </tr>
+                                <tr>
+                                    <th>
+                                        <label for="FormControlInputPassword" class="form-label">Password</label>
+                                    </th>
+                                    <th>
+                                        <input type="password" class="form-control m-2" id="FormControlInputPassword" name="password" placeholder="Enter your password" required>
+                                    </th>
+                                    <th>
+                                        <input type="submit" class="btn btn-warning text-secondary fw-bold ms-3" value="Login">
+                                    </th>
+                                </tr>
+                            </table>
+                        </form>
+                    </div>
+                    <div class="col">
+                        <h3>If you do not have an account, you can create a new account for new students.</h3>
+                        <span id="BtnShowRegisterSectionStudents" class="btn btn-warning fw-bold text-secondary">Create
+                            new account</span>
+                    </div>
+                </div>
+                <!-- Faculty Member -->
+                <div id="DivLoginFacultyMember" class="container-fluid row mb-2 pb-5" hidden>
+                    <div class="col">
+                        <form action="db/loginFacultyMember.php" method="POST">
+                            <table>
+                                <tr>
+                                    <th>
+                                        <label for="FormControlInputEmail" class="form-label">Email</label>
+                                    </th>
+                                    <th>
+                                        <input type="email" class="form-control m-2" id="FormControlInputEmail" name="email" placeholder="Enter your Email" required>
+                                    </th>
+                                </tr>
+                                <tr>
+                                    <th>
+                                        <label for="FormControlInputPassword" class="form-label">Password</label>
+                                    </th>
+                                    <th>
+                                        <input type="password" class="form-control m-2" id="FormControlInputPassword" name="password" placeholder="Enter your password" required>
+                                    </th>
+                                    <th>
+                                        <input type="submit" class="btn btn-warning text-secondary fw-bold ms-3" value="Login">
+                                    </th>
+                                </tr>
+                            </table>
+                        </form>                        
+                    </div>
+                    <div class="col">
+                        <div class="col">
+                            <h3>If you do not have an account, you can create a new account for new faculty member.</h3>
+                            <span id="BtnShowRegisterSectionFacultyMember"
+                                class="btn btn-warning fw-bold text-secondary">Create new account</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Register Section -->
+    <section id="RegisterSection" class="Register text-light container-fluid py-5" hidden>
+        <div class="container-fluid">
+            <div class="bg-warning py-3 px-5">
+                <h1 class="text-center fw-bold">Register</h1>
+                <div class="row text-center">
+                    <div id="BtnRegisterFacultyMembers" class="col-5 btn">
+                        <span class="fw-bold">Faculty Members</span>
+                    </div>
+                    <div class="col">
+                        <span class="fw-bold">|</span>
+                    </div>
+                    <div id="BtnRegisterStudents" class="col-5 btn btn-dark">
+                        <span class="fw-bold">Students</span>
+                    </div>
+                </div>
+            </div>
+            <div class="container mt-5">
+                <!-- Students Registration Form -->
+                <div id="DivRegisterStudents" class="container-fluid row">
+                    <div class="col">
+                        <form action="db/registerStudent.php" method="post">
+                            <table>
+                                <tr>
+                                    <th>
+                                        <label for="FormControlInputID" class="form-label">Student ID</label>
+                                    </th>
+                                    <th>
+                                        <input type="text" class="form-control m-2" id="FormControlInputID" name="SSN_Student" placeholder="Enter ID" required>
+                                    </th>
+                                </tr>
+                                <tr>
+                                    <th>
+                                        <label for="FormControlInputName" class="form-label">Student Name</label>
+                                    </th>
+                                    <th>
+                                        <input type="text" class="form-control m-2" id="FormControlInputName" name="NameStudent" placeholder="Enter name" required>
+                                    </th>
+                                </tr>
+                                <tr>
+                                    <th>
+                                        <label for="FormControlInputEmail" class="form-label">Student Email</label>
+                                    </th>
+                                    <th>
+                                        <input type="email" class="form-control m-2" id="FormControlInputEmail" name="EmailStudent" placeholder="Your Email" required>
+                                    </th>
+                                </tr>
+                                <tr>
+                                    <th>
+                                        <label for="FormControlInputPassword" class="form-label">Password</label>
+                                    </th>
+                                    <th>
+                                        <input type="password" class="form-control m-2" id="FormControlInputPassword" name="PasswordStudent" placeholder="Enter strong password" required>
+                                    </th>
+                                </tr>
+                                <tr>
+                                    <th>
+                                        <label for="FormControlInputConfirm" class="form-label">Confirm Password</label>
+                                    </th>
+                                    <th>
+                                        <input type="password" class="form-control m-2" id="FormControlInputConfirm" name="ConfirmPasswordStudent" placeholder="Confirm password" required>
+                                    </th>
+                                    <th>
+                                        <input type="submit" class="btn btn-warning text-secondary fw-bold ms-3" value="Register">
+                                    </th>
+                                </tr>
+                            </table>
+                        </form>
+                    </div>
+                    <div class="col">
+                        <div class="col">
+                            <h3>If you already have an account, you can log in using your existing account.</h3>
+                            <span id="BtnShowLoginSectionStudents" class="btn btn-warning fw-bold text-secondary">Log in</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Faculty Member Registration Form -->
+                <div id="DivRegisterFacultyMember" class="container-fluid row mb-2 pb-5" hidden>
+                    <div class="col">
+                        <form action="db/registerFacultyMember.php" method="post">
+                            <table>
+                                <tr>
+                                    <th>
+                                        <label for="FormControlInputName" class="form-label">Name</label>
+                                    </th>
+                                    <th>
+                                        <input type="text" class="form-control m-2" id="FormControlInputName" name="NameFacultyMember" placeholder="Enter name" required>
+                                    </th>
+                                </tr>
+                                <tr>
+                                    <th>
+                                        <label for="FormControlInputEmail" class="form-label">Email</label>
+                                    </th>
+                                    <th>
+                                        <input type="email" class="form-control m-2" id="FormControlInputEmail" name="EmailFacultyMember" placeholder="Your Email" required>
+                                    </th>
+                                </tr>
+                                <tr>
+                                    <th>
+                                        <label for="FormControlInputPassword" class="form-label">Password</label>
+                                    </th>
+                                    <th>
+                                        <input type="password" class="form-control m-2" id="FormControlInputPassword" name="PasswordFacultyMember" placeholder="Enter strong password" required>
+                                    </th>
+                                </tr>
+                                <tr>
+                                    <th>
+                                        <label for="FormControlInputConfirm" class="form-label">Confirm Password</label>
+                                    </th>
+                                    <th>
+                                        <input type="password" class="form-control m-2" id="FormControlInputConfirm" name="ConfirmPasswordFacultyMember" placeholder="Confirm password" required>
+                                    </th>
+                                    <th>
+                                        <input type="submit" class="btn btn-warning text-secondary fw-bold ms-3" value="Register">
+                                    </th>
+                                </tr>
+                            </table>
+                        </form>
+                    </div>
+                    <div class="col">
+                        <div class="col">
+                            <h3>If you already have an account, you can log in using your existing account.</h3>
+                            <span id="BtnShowLoginSectionFacultyMember" class="btn btn-warning fw-bold text-secondary">Log in</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+    <footer class="bg-dark text-light text-center fw-bold py-3">
+        <p class="mb-0 text-warning">&copy; 2024 All Rights Reserved</p>
+    </footer>
+
+</body>
+<script>
+    var LoginSection = document.getElementById("LoginSection");
+    var RegisterSection = document.getElementById("RegisterSection");
+
+    var BtnShowLoginSectionStudents = document.getElementById("BtnShowLoginSectionStudents");
+    var BtnShowRegisterSectionStudents = document.getElementById("BtnShowRegisterSectionStudents");
+    var BtnShowLoginSectionFacultyMember = document.getElementById("BtnShowLoginSectionFacultyMember");
+    var BtnShowRegisterSectionFacultyMember = document.getElementById("BtnShowRegisterSectionFacultyMember");
+
+    // buttons Login
+    var BtnLoginFacultyMembers = document.getElementById("BtnLoginFacultyMembers");
+    var BtnLoginStudents = document.getElementById("BtnLoginStudents");
+    // Divs Login
+    var DivLoginFacultyMember = document.getElementById("DivLoginFacultyMember");
+    var DivLoginStudents = document.getElementById("DivLoginStudents");
+
+    // buttons Register 
+    var BtnRegisterFacultyMembers = document.getElementById("BtnRegisterFacultyMembers");
+    var BtnRegisterStudents = document.getElementById("BtnRegisterStudents");
+    // Divs Register
+    var DivRegisterFacultyMember = document.getElementById("DivRegisterFacultyMember");
+    var DivRegisterStudents = document.getElementById("DivRegisterStudents");
+
+    BtnShowLoginSectionStudents.addEventListener("click", function () {
+        RegisterSection.hidden = true;
+        LoginSection.hidden = false;
+        BtnLoginFacultyMembers.classList.remove("btn-dark");
+        BtnLoginStudents.classList.add("btn-dark");
+        DivLoginFacultyMember.hidden = true;
+        DivLoginStudents.hidden = false;
+    });
+    BtnShowRegisterSectionStudents.addEventListener("click", function () {
+        RegisterSection.hidden = false;
+        LoginSection.hidden = true;
+        BtnRegisterFacultyMembers.classList.remove("btn-dark");
+        BtnRegisterStudents.classList.add("btn-dark");
+        DivRegisterFacultyMember.hidden = true;
+        DivRegisterStudents.hidden = false;
+    });
+    BtnShowLoginSectionFacultyMember.addEventListener("click", function () {
+        RegisterSection.hidden = true;
+        LoginSection.hidden = false;
+        BtnLoginFacultyMembers.classList.add("btn-dark");
+        BtnLoginStudents.classList.remove("btn-dark");
+        DivLoginFacultyMember.hidden = false;
+        DivLoginStudents.hidden = true;
+    });
+    BtnShowRegisterSectionFacultyMember.addEventListener("click", function () {
+        RegisterSection.hidden = false;
+        LoginSection.hidden = true;
+        BtnRegisterFacultyMembers.classList.add("btn-dark");
+        BtnRegisterStudents.classList.remove("btn-dark");
+        DivRegisterFacultyMember.hidden = false;
+        DivRegisterStudents.hidden = true;
+    });
+
+    // Add event listeners to buttons
+    BtnLoginFacultyMembers.addEventListener("click", function () {
+        BtnLoginFacultyMembers.classList.add("btn-dark");
+        BtnLoginStudents.classList.remove("btn-dark");
+        DivLoginFacultyMember.hidden = false;
+        DivLoginStudents.hidden = true;
+    });
+
+    BtnLoginStudents.addEventListener("click", function () {
+        BtnLoginFacultyMembers.classList.remove("btn-dark");
+        BtnLoginStudents.classList.add("btn-dark");
+        DivLoginFacultyMember.hidden = true;
+        DivLoginStudents.hidden = false;
+    });
+
+    // Add event listeners to buttons
+    BtnRegisterFacultyMembers.addEventListener("click", function () {
+        BtnRegisterFacultyMembers.classList.add("btn-dark");
+        BtnRegisterStudents.classList.remove("btn-dark");
+        DivRegisterFacultyMember.hidden = false;
+        DivRegisterStudents.hidden = true;
+    });
+
+    BtnRegisterStudents.addEventListener("click", function () {
+        BtnRegisterFacultyMembers.classList.remove("btn-dark");
+        BtnRegisterStudents.classList.add("btn-dark");
+        DivRegisterFacultyMember.hidden = true;
+        DivRegisterStudents.hidden = false;
+    });
+</script>
+
+<script src="Bootstrap&icons/js/bootstrap.bundle.min.js"></script>
+<script src="Bootstrap&icons/js/all.min.js"></script>
+
+</html>
+
+

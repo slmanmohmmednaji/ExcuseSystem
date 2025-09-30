@@ -1,0 +1,109 @@
+body{
+background-image: url(../imgs/starry-night-sky-png-61616514258.jpg);
+}
+
+hr{
+  border: 1;
+  opacity: 100%;
+}
+
+/* section.ShowData  */
+section.ShowData table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  margin: 20px 0;
+}
+
+section.ShowData th, td {
+  padding: 12px;
+  text-align: left;
+  border: 1px solid #ddd;
+}
+
+section.ShowData th {
+  background-color: #f2f2f2;
+  color: #333;
+}
+
+section.ShowData tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+section.ShowData tr:hover {
+  background-color: #f1f1f1;
+}
+
+section.ShowData table .btn {
+  font-weight: bold;
+  padding: 5px 10px;
+  background-color: #007bff;
+  color: white;
+  text-align: center;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+}
+section.ShowData table .btn:hover {
+  background-color: #0056b3;
+}
+
+/* section.UplodeExcuses */
+section.UplodeExcuses form {
+  max-width: 900px;
+  margin: 20px auto; 
+  padding: 20px;
+  background-color: #343a40; 
+  border-radius: 8px;
+}
+
+section.UplodeExcuses form table {
+  width: 100%;
+}
+
+section.UplodeExcuses form th {
+  text-align: left;
+  padding: 10px;
+  vertical-align: top; 
+}
+
+section.UplodeExcuses form input[type="date"],
+section.UplodeExcuses form select,
+section.UplodeExcuses form input[type="file"],
+section.UplodeExcuses form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 8px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+  border: 1px solid #ced4da;
+}
+
+section.UplodeExcuses form input[type="radio"] {
+  margin-right: 5px;
+}
+
+section.UplodeExcuses form input[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  background-color: #ffc107;
+  color: #000;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+section.UplodeExcuses form input[type="submit"]:hover {
+  background-color: #e0a800;
+}
+
+section.UplodeExcuses label, section.UplodeExcuses th {
+  color: #fff; 
+}
+
+section.UplodeExcuses textarea {
+  resize: vertical; 
+}
+
+
